@@ -1,0 +1,14 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+
+  <form action="" method="post" class="p-4 border rounded shadow-sm bg-light mt-5">
+    {% csrf_token %}
+    {{ form }}
+    <input type="submit" class="btn btn-primary mt-2" value="Login">
+    <a href="{% url 'register_view' %}" class="btn btn-link text-decoration-none mt-3">Create new account</a>
+  </form>
+
+
+{% endblock %}
